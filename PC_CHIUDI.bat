@@ -1,3 +1,1 @@
-cd\
-cd "C:\Program Files\Piriform\CCleaner 7\"
-CCleaner.exe
+explorer.exe "shell:AppsFolder\8741Veirbel.Fixyfier_a9nzdnn6kvvaw!Fixyfier"
