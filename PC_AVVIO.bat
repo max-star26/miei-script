@@ -21,6 +21,38 @@ rem ***URLs***
 rem set url_blank="about:blank"
 set url_login="https://mail.google.com/" 
 
+rem ***PROGRAMMI***
+rem ===CASA===
+set softwC1="C:\Program Files\Google\Drive File Stream\launch.bat"
+set softwC2="C:\Program Files\Cryptomator\Cryptomator.exe"
+set softwC3="C:\Users\massi\AppData\Local\JDownloader 2.0\JDownloader2.exe"
+set softwC4="C:\Program Files (x86)\Synology\SynologyDrive\bin\launcher.exe"
+set softwC5="C:\Users\massi\Documents\DBs\q-dir.qdr"
+set softwC6="C:\Program Files\Microsoft OneDrive\OneDrive.exe"
+set softwC7="C:\Users\massi\Documents\Claude\Agenti\RobotAssistente\Programma\RobotAssistente.exe"
+set softwC8="C:\Users\massi\AppData\Roaming\Telegram Desktop\Telegram.exe"
+set softwC9="C:\Program Files\Mozilla Firefox\firefox.exe" 
+set softwCpar1="-private-window"
+set softwC10="C:\Users\massi\Documents\DBs\copy_DB_MediaMonkey.bat"
+set softwC11="C:\Users\massi\Documents\DBs\copy_DB_Calibre.bat"
+rem set softwC12="C:\Programmi Portable\PortableApps\Windhawk\windhawk.exe"
+rem set softwC13="C:\Windows\explorer.exe"
+rem set softwC14="C:\Programmi Portable\PortableApps\Linkbar_1_6_9\Linkbar64.exe"
+set softwC15="C:\Program Files\TightVNC\tvnviewer.exe"
+rem ===ROMA===
+set softwR1="C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE"
+rem set softwR2="C:\Program Files\Microsoft Office\root\Office16\ONENOTE.EXE"
+set softwR3="C:\Users\bllmsm70r10e514b\Downloads\Q-Dir_MAX.qdr"
+set softwR4="C:\Users\bllmsm70r10e514b\AppData\Local\Microsoft\WindowsApps\ms-teams.exe"
+set softwRpar1=""
+rem set softwR5="C:\Program Files\Google\Google Earth Pro\client\googleearth.exe"
+rem set softwR6="C:\Users\bllmsm70r10e514b\Downloads\Virtual Machines\Windows 11 x64\Windows 11 x64.vmx"
+rem ===MILANO===
+set softwM1="C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE"
+set softwM2="C:\Program Files\Microsoft Office\root\Office16\ONENOTE.EXE"
+set softwM3="C:\Users\bllmsm70r10e514b\AppData\Local\Microsoft\Teams\Update.exe"
+set softwMpar1="--processStart Teams.exe --process-start-args --profile=AAD"
+
 rem ================= SEZIONE SCELTA LOCATION ==============================================
 CHOICE /C cmrt /T 30 /D c /M "Seleziona [C]asa [M]ilano [R]oma [T]est: "
 echo *************************************************************
@@ -33,22 +65,6 @@ goto END
 rem ================= SEZIONE CASA ==============================================
 :SUB_CASA
 	rem @echo on
-	set softwC1="C:\Program Files\Google\Drive File Stream\launch.bat"
-	set softwC2="C:\Program Files\Cryptomator\Cryptomator.exe"
-	set softwC3="C:\Users\massi\AppData\Local\JDownloader 2.0\JDownloader2.exe"
-	set softwC4="C:\Program Files (x86)\Synology\SynologyDrive\bin\launcher.exe"
-	set softwC5="C:\Users\massi\Documents\DBs\q-dir.qdr"
-	set softwC6="C:\Program Files\Microsoft OneDrive\OneDrive.exe"
-	set softwC7="C:\Users\massi\Documents\Claude\Agenti\RobotAssistente\Programma\RobotAssistente.exe"
-	set softwC8="C:\Users\massi\AppData\Roaming\Telegram Desktop\Telegram.exe"
-	set softwC9="C:\Program Files\Mozilla Firefox\firefox.exe" 
-	set softwCpar1="-private-window"
-	set softwC10="C:\Users\massi\Documents\DBs\copy_DB_MediaMonkey.bat"
-	set softwC11="C:\Users\massi\Documents\DBs\copy_DB_Calibre.bat"
-	rem set softwC12="C:\Programmi Portable\PortableApps\Windhawk\windhawk.exe"
-	rem set softwC13="C:\Windows\explorer.exe"
-	rem set softwC14="C:\Programmi Portable\PortableApps\Linkbar_1_6_9\Linkbar64.exe"
-	set softwC15="C:\Program Files\TightVNC\tvnviewer.exe"
 	
 	rem lancio pagina login
 	start "BRW" %BROWSER1% %url_login:~1,-1% 
@@ -99,10 +115,6 @@ goto END
 rem ================= SEZIONE MLANO ==============================================
 :SUB_MILANO
 	@echo on
-	set softwM1="C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE"
-	set softwM2="C:\Program Files\Microsoft Office\root\Office16\ONENOTE.EXE"
-	set softwM3="C:\Users\bllmsm70r10e514b\AppData\Local\Microsoft\Teams\Update.exe"
-	set softwMpar1="--processStart Teams.exe --process-start-args --profile=AAD"
 	
 	rem lancio pagina login
 	start "BRW" %BROWSER1% %url_login:~1,-1% 
@@ -120,13 +132,6 @@ goto END
 rem ================= SEZIONE ROMA ==============================================
 :SUB_ROMA
 	@echo on
-	set softwR1="C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE"
-	rem set softwR2="C:\Program Files\Microsoft Office\root\Office16\ONENOTE.EXE"
-	set softwR3="C:\Users\bllmsm70r10e514b\Downloads\Q-Dir_MAX.qdr"
-	set softwR4="C:\Users\bllmsm70r10e514b\AppData\Local\Microsoft\WindowsApps\ms-teams.exe"
-	set softwRpar1=""
-	rem set softwR5="C:\Program Files\Google\Google Earth Pro\client\googleearth.exe"
-	rem set softwR6="C:\Users\bllmsm70r10e514b\Downloads\Virtual Machines\Windows 11 x64\Windows 11 x64.vmx"
 	
 	rem lancio pagina login
 	start "BRW" %BROWSER1% %url_login:~1,-1% 
