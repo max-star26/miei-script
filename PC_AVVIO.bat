@@ -29,7 +29,7 @@ set softwC3="C:\Users\massi\AppData\Local\JDownloader 2.0\JDownloader2.exe"
 set softwC4="C:\Program Files (x86)\Synology\SynologyDrive\bin\launcher.exe"
 set softwC5="C:\Users\massi\Documents\DBs\q-dir.qdr"
 set softwC6="C:\Program Files\Microsoft OneDrive\OneDrive.exe"
-set softwC7="C:\Users\massi\Documents\Claude\Agenti\RobotAssistente\Programma\RobotAssistente.exe"
+set softwC7="C:\Users\massi\Documents\Claude\Agenti\RobotAssistente\Programma\Robot Assistente.exe"
 set softwC8="C:\Users\massi\AppData\Roaming\Telegram Desktop\Telegram.exe"
 set softwC9="C:\Program Files\Mozilla Firefox\firefox.exe" 
 set softwCpar1="-private-window"
@@ -38,7 +38,7 @@ set softwC11="C:\Users\massi\Documents\DBs\copy_DB_Calibre.bat"
 rem set softwC12="C:\Programmi Portable\PortableApps\Windhawk\windhawk.exe"
 rem set softwC13="C:\Windows\explorer.exe"
 rem set softwC14="C:\Programmi Portable\PortableApps\Linkbar_1_6_9\Linkbar64.exe"
-set softwC15="C:\Program Files\TightVNC\tvnviewer.exe"
+rem set softwC15="C:\Program Files\TightVNC\tvnviewer.exe"
 rem ===ROMA===
 set softwR1="C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE"
 rem set softwR2="C:\Program Files\Microsoft Office\root\Office16\ONENOTE.EXE"
@@ -103,8 +103,8 @@ rem ================= SEZIONE CASA =============================================
 	rem timeout /t %tempo% /nobreak
 	rem start "P14" %softwC14%
 	rem timeout /t %tempo% /nobreak
-	start "P15" %softwC15%
-	timeout /t %tempo% /nobreak
+	rem start "P15" %softwC15%
+	rem timeout /t %tempo% /nobreak
 	
 	rem sposta le finestre selezionate in Desktop Virtuale
 	rem cd C:\Programmi Portable\PortableApps\VirtualDesktop11
